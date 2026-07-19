@@ -1,0 +1,2 @@
+# idcom
+informasi data computer
